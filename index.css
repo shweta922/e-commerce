@@ -3,6 +3,9 @@
     padding: 0;
     box-sizing: border-box;
 }
+body{
+    padding:10px;
+}
 nav{
     display: flex;
     padding: 30px;
@@ -11,8 +14,13 @@ nav{
 .logo{
     display: flex;
     align-items: center;
-    justify-content: space-between;
     gap:90px;
+}
+.logo h5 svg {
+    width: 30px;
+    height: 30px;
+    display: block;
+    flex-shrink: 0;
 }
 ul{
     display:flex;
@@ -28,4 +36,95 @@ a svg{
     color:black;
     cursor:pointer;
     display:flex;
+}
+.main h1{
+     font-size: 50px;
+}
+p{
+    font-size: 20px;
+}
+.filter {
+    margin-top: 30px;
+}
+
+.filter-button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.filter-button svg {
+    width: 20px;
+    height: 20px;
+    display: block;
+    flex-shrink: 0;
+}
+.products {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-card {
+    flex: 1;
+    min-width: 0;
+}
+
+.product-card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin-top: 12px;
+}
+.product-card p {
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.product-card h4 {
+    font-size: 17px;
+    margin-top: 10px;
+}
+.footer svg{
+    width: 30px;
+    height: 30px;
+    display: block;
+    flex-shrink: 0;
+    font-size:5px;
+}
+.footer {
+    background: #f4f4f0;
+    padding:25px;
+    margin-top: 60px;
+    display:flex;
+}
+.footer-links ul{
+    display:inline;
+    padding: 30px; 
+    gap:30px; 
+}
+.footer h3{
+    font-size: 25px;
+    display: flex;
+}
+.footer-links{
+    display:inline; 
+    padding:20px;
+    gap:20px; 
+}
+.email{
+    margin-top: 0%;
+    margin-right: 100px;
 }
